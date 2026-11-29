@@ -12,30 +12,34 @@
 
 ## Structure du dépôt
 
-Chaque dossier `TPx/` regroupe les fichiers de travail et le compte rendu Markdown du TP. Le sous-dossier `Rendu/` contient le document Word et le sujet PDF correspondant.
+Chaque dossier `TPx/` contient un `README.md` qui s'affiche automatiquement à son ouverture sur GitHub. Il donne accès au compte rendu Markdown, au document Word et au sujet PDF dans `Rendu/`.
 
 ```text
 TPs/
 ├── README.md
 ├── TP1/
+│   ├── README.md
 │   ├── Rendu_TP1_Git.md
 │   ├── file1.txt, file2.txt, file3.txt, file4.txt
 │   └── Rendu/
 │       ├── Rendu TP1.docx
 │       └── TP1_Git.pdf
 ├── TP2/
+│   ├── README.md
 │   ├── Rendu_TP2_GitHub.md
 │   ├── First_Project/
 │   └── Rendu/
 │       ├── Rendu TP2.docx
 │       └── TP2_GitHub.pdf
 ├── TP3/
+│   ├── README.md
 │   ├── Rendu_TP3_Branche.md
 │   ├── fichiers de l'exercice
 │   └── Rendu/
 │       ├── Rendu TP3.docx
 │       └── TP3_Branche.pdf
 └── TP4/
+    ├── README.md
     ├── Rendu_TP4_Merge.md
     ├── fichiers de l'exercice et Captures/
     └── Rendu/
@@ -51,6 +55,7 @@ TPs/
 
 Configuration de Git, initialisation d'un dépôt, cycle des fichiers, commits et consultation de l'historique.
 
+- [Page d'accueil du dossier TP1](./TP1/README.md)
 - [Compte rendu Markdown](./TP1/Rendu_TP1_Git.md)
 - [Compte rendu Word](./TP1/Rendu/Rendu%20TP1.docx)
 - [Sujet PDF](./TP1/Rendu/TP1_Git.pdf)
@@ -59,6 +64,7 @@ Configuration de Git, initialisation d'un dépôt, cycle des fichiers, commits e
 
 Clonage, synchronisation `push`/`pull`, `.gitignore` et authentification HTTPS/SSH.
 
+- [Page d'accueil du dossier TP2](./TP2/README.md)
 - [Compte rendu Markdown](./TP2/Rendu_TP2_GitHub.md)
 - [Compte rendu Word](./TP2/Rendu/Rendu%20TP2.docx)
 - [Sujet PDF](./TP2/Rendu/TP2_GitHub.pdf)
@@ -68,6 +74,7 @@ Clonage, synchronisation `push`/`pull`, `.gitignore` et authentification HTTPS/S
 
 Création et navigation entre branches, `HEAD`, `git diff` et restauration des changements.
 
+- [Page d'accueil du dossier TP3](./TP3/README.md)
 - [Compte rendu Markdown](./TP3/Rendu_TP3_Branche.md)
 - [Compte rendu Word](./TP3/Rendu/Rendu%20TP3.docx)
 - [Sujet PDF](./TP3/Rendu/TP3_Branche.pdf)
@@ -76,6 +83,7 @@ Création et navigation entre branches, `HEAD`, `git diff` et restauration des c
 
 Fusion classique, visualisation de l'historique, fusion `--squash` et comparaison avec le rebasage.
 
+- [Page d'accueil du dossier TP4](./TP4/README.md)
 - [Compte rendu Markdown](./TP4/Rendu_TP4_Merge.md)
 - [Compte rendu Word](./TP4/Rendu/Rendu%20TP4.docx)
 - [Sujet PDF](./TP4/Rendu/TP4_Merge.pdf)
