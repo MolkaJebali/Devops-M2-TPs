@@ -31,6 +31,10 @@ git add base.txt
 git commit -m "Initialisation du dépôt TP4"
 ```
 
+![Initialisation du dépôt TP4 et commit de départ](TP4/Captures/01-initialisation.png)
+
+*Figure 1 — Création du dépôt d'exercice et du commit initial.*
+
 Si Git a créé la branche `master` par défaut, utilisez `master` à la place de `main` dans toutes les commandes, ou renommez-la :
 
 ```bash
@@ -68,6 +72,10 @@ echo "Correctif urgent : gestion du cas limite." > HotfixFile2.txt
 git add HotfixFile2.txt
 git commit -m "Ajout du second correctif hotfix"
 ```
+
+![Branche hotfix avec ses deux commits](TP4/Captures/02-hotfix.png)
+
+*Figure 2 — Création de la branche `hotfix` et commits indépendants.*
 
 Chaque commit enregistre un changement indépendant. Les deux fichiers sont présents dans le dossier [TP4](./TP4/).
 
@@ -142,6 +150,10 @@ Le graphe montre les deux lignes de développement qui se rejoignent sur le comm
 
 Le commit de merge conserve les deux parents et rend visible la réunion des historiques.
 
+![Fusion hotfix dans main et graphe Git](TP4/Captures/03-merge-hotfix.png)
+
+*Figure 3 — Fusion classique de `hotfix` dans `main`, liste des fichiers et graphe des commits.*
+
 ---
 
 ## 4. Fusion `--squash` de `squashBranch`
@@ -175,6 +187,10 @@ git add squashtest2.txt
 git commit -m "Ajout de squashtest2"
 ```
 
+![Commits réalisés sur squashBranch](TP4/Captures/04-squash-commits.png)
+
+*Figure 4 — Deux commits successifs sur `squashBranch`, séparés par un commit sur `main`.*
+
 ### 11) Appliquer le squash sur `main` et observer le log
 
 ```bash
@@ -185,6 +201,10 @@ git log --oneline --graph --decorate -6
 ```
 
 `git merge --squash` prépare les changements dans l'index, sans créer de commit de merge et sans déplacer `HEAD`. Le log consulté immédiatement ne montre donc pas encore les deux nouveaux fichiers comme un commit sur `main`; ils sont prêts à être validés. Il ne faut pas oublier l'étape suivante.
+
+![Changements préparés par merge squash](TP4/Captures/05-squash-staged.png)
+
+*Figure 5 — Les deux fichiers sont staged après `git merge --squash`, avant la création du commit.*
 
 ### 12) Créer le commit demandé
 
@@ -207,6 +227,10 @@ git ls-files
 ```
 
 On doit retrouver `squashtest1.txt`, `squashtest2.txt` et `MainSquashtest1.txt`, en plus des quatre fichiers de la partie `hotfix`.
+
+![Historique final du squash et fichiers suivis](TP4/Captures/06-squash-final.png)
+
+*Figure 6 — Commit `Merge squash into main`, historique complet, fichiers suivis et dépôt propre.*
 
 ---
 

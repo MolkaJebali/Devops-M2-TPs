@@ -28,7 +28,7 @@ TPs/
 ├── TP1/                 Fichiers du dépôt local et copie du compte rendu
 ├── TP2/                 Projet First_Project et copie du compte rendu
 ├── TP3/                 Fichiers de branches et copie du compte rendu
-└── TP4/                 Fichiers de merge/squash et copie du compte rendu
+└── TP4/                 Fichiers, captures d'écran et compte rendu du merge/squash
 ```
 
 Les fichiers `TP1_Git.pdf`, `TP2_GitHub.pdf`, `TP3_Branche.pdf` et `TP4_Merge.pdf` sont les sujets des travaux pratiques.
