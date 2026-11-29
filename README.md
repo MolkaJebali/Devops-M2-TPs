@@ -1,4 +1,4 @@
-# Travaux Pratiques DevOps : Git & GitHub
+# Travaux pratiques DevOps : Git & GitHub
 
 **Formation :** Master 2 - Big Data
 
@@ -12,26 +12,36 @@
 
 ## Structure du dépôt
 
-Ce dépôt regroupe les comptes rendus Markdown et Word, ainsi que les fichiers utilisés dans les quatre travaux pratiques.
+Chaque dossier `TPx/` regroupe les fichiers de travail et le compte rendu Markdown du TP. Le sous-dossier `Rendu/` contient le document Word et le sujet PDF correspondant.
 
 ```text
 TPs/
 ├── README.md
-├── Rendu_TP1_Git.md
-├── Rendu_TP2_GitHub.md
-├── Rendu_TP3_Branche.md
-├── Rendu_TP4_Merge.md
-├── Rendu TP1.docx
-├── Rendu TP2.docx
-├── Rendu TP3.docx
-├── Rendu TP4.docx
-├── TP1/                 Fichiers du dépôt local et copie du compte rendu
-├── TP2/                 Projet First_Project et copie du compte rendu
-├── TP3/                 Fichiers de branches et copie du compte rendu
-└── TP4/                 Fichiers, captures d'écran et compte rendu du merge/squash
+├── TP1/
+│   ├── Rendu_TP1_Git.md
+│   ├── file1.txt, file2.txt, file3.txt, file4.txt
+│   └── Rendu/
+│       ├── Rendu TP1.docx
+│       └── TP1_Git.pdf
+├── TP2/
+│   ├── Rendu_TP2_GitHub.md
+│   ├── First_Project/
+│   └── Rendu/
+│       ├── Rendu TP2.docx
+│       └── TP2_GitHub.pdf
+├── TP3/
+│   ├── Rendu_TP3_Branche.md
+│   ├── fichiers de l'exercice
+│   └── Rendu/
+│       ├── Rendu TP3.docx
+│       └── TP3_Branche.pdf
+└── TP4/
+    ├── Rendu_TP4_Merge.md
+    ├── fichiers de l'exercice et Captures/
+    └── Rendu/
+        ├── Rendu TP4.docx
+        └── TP4_Merge.pdf
 ```
-
-Les fichiers `TP1_Git.pdf`, `TP2_GitHub.pdf`, `TP3_Branche.pdf` et `TP4_Merge.pdf` sont les sujets des travaux pratiques.
 
 ---
 
@@ -41,30 +51,35 @@ Les fichiers `TP1_Git.pdf`, `TP2_GitHub.pdf`, `TP3_Branche.pdf` et `TP4_Merge.pd
 
 Configuration de Git, initialisation d'un dépôt, cycle des fichiers, commits et consultation de l'historique.
 
-- [Compte rendu Markdown](./Rendu_TP1_Git.md)
-- [Compte rendu Word](./Rendu%20TP1.docx)
+- [Compte rendu Markdown](./TP1/Rendu_TP1_Git.md)
+- [Compte rendu Word](./TP1/Rendu/Rendu%20TP1.docx)
+- [Sujet PDF](./TP1/Rendu/TP1_Git.pdf)
 
 ### 2. TP2 : GitHub — Dépôt distant, sécurité et bonnes pratiques
 
 Clonage, synchronisation `push`/`pull`, `.gitignore` et authentification HTTPS/SSH.
 
-- [Compte rendu Markdown](./Rendu_TP2_GitHub.md)
-- [Compte rendu Word](./Rendu%20TP2.docx)
+- [Compte rendu Markdown](./TP2/Rendu_TP2_GitHub.md)
+- [Compte rendu Word](./TP2/Rendu/Rendu%20TP2.docx)
+- [Sujet PDF](./TP2/Rendu/TP2_GitHub.pdf)
+- [Fichiers du projet First_Project](./TP2/First_Project/)
 
 ### 3. TP3 : Git — Gestion des branches et stratégies de versioning
 
 Création et navigation entre branches, `HEAD`, `git diff` et restauration des changements.
 
-- [Compte rendu Markdown](./Rendu_TP3_Branche.md)
-- [Compte rendu Word](./Rendu%20TP3.docx)
+- [Compte rendu Markdown](./TP3/Rendu_TP3_Branche.md)
+- [Compte rendu Word](./TP3/Rendu/Rendu%20TP3.docx)
+- [Sujet PDF](./TP3/Rendu/TP3_Branche.pdf)
 
 ### 4. TP4 : Git — Merge et rebase
 
 Fusion classique, visualisation de l'historique, fusion `--squash` et comparaison avec le rebasage.
 
-- [Compte rendu Markdown](./Rendu_TP4_Merge.md)
-- [Compte rendu Word](./Rendu%20TP4.docx)
-- [Fichiers du TP4](./TP4/)
+- [Compte rendu Markdown](./TP4/Rendu_TP4_Merge.md)
+- [Compte rendu Word](./TP4/Rendu/Rendu%20TP4.docx)
+- [Sujet PDF](./TP4/Rendu/TP4_Merge.pdf)
+- [Captures d'écran](./TP4/Captures/)
 
 ---
 
